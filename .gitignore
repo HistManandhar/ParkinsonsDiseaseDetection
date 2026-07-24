@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+tf_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Dataset
+dataset/*.data
+
+# TensorFlow models
+*.keras
+*.h5
+
+# OS files
+.DS_Store
+Thumbs.db
